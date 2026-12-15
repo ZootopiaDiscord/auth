@@ -36,8 +36,8 @@
     validate_certs: "{{ validate_certs | default(true) }}"
 
     realm: "{{ keycloak_realm_name }}"
-    optional_clientscopes: []
-    default_clientscopes:
+    optional_client_scopes: []
+    default_client_scopes:
       - acr
       - basic
       - web-origins
