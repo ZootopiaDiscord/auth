@@ -26,6 +26,7 @@ clients:
     optional_client_scopes:
       - profile
       - roles
+      - offline_access
 
   - client_id: aio-dev
     name: Zootopia AIO (dev)
@@ -42,3 +43,4 @@ clients:
     optional_client_scopes:
       - profile
       - roles
+      - offline_access

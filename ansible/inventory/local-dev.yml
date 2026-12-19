@@ -26,3 +26,4 @@ all:
               optional_client_scopes:
                 - profile
                 - roles
+                - offline_access

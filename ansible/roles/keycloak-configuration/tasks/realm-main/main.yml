@@ -18,5 +18,11 @@
     brute_force_protected: true
     failure_factor: 5
 
+    # Sessions
+    offline_session_idle_timeout: 2592000 # 30 days
+    offline_session_max_lifespan_enabled: false
+
     # Tokens
     default_signature_algorithm: ES256
+    revoke_refresh_token: true
+    refresh_token_max_reuse: 0
